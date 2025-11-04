@@ -1,0 +1,23 @@
+{
+  "name": "prismamastery",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/raw-query.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.23",
+    "prisma": "^6.18.0",
+    "ts-node": "^10.9.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@prisma/client": "^6.18.0"
+  },
+  "description": "Welcome to the PrismaMastery repository! This repository is part of the Advance Web Development course offered by Programming Hero. Here, you'll find resources and tutorials related to Prisma, a modern database toolkit for Node.js and TypeScript.",
+  "keywords": [],
+  "author": "",
+  "type": "commonjs"
+}
